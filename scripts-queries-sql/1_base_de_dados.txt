@@ -1,0 +1,66 @@
+BASE DE DADOS — E-COMMERCE
+=================================
+
+Exemplos para testar os cadastros disponíveis no menu.py
+
+Primeiro, execute a opção 0 para criar o banco e as tabelas
+Cadastre os produtos e os clientes antes dos endereços e dos pedidos
+Os IDs próprios de cada tabela são gerados automaticamente pelo PostgreSQL
+Os IDs abaixo consideram um banco novo e cadastros feitos na ordem apresentada
+Se já houver registros, consulte os IDs reais pela opção 5 do menu e use-os nos relacionamentos
+Digite os preços com ponto decimal e as datas no formato AAAA-MM-DD
+Os nomes e os dados de contato são fictícios e servem apenas para demonstração
+
+1. PRODUTOS (opção 1)
+---------------------
+
+id_produto | nome_produto           | preço   | categoria   | estoque
+1          | Teclado Mecânico       | 249.90  | Informática | 25
+2          | Fone Bluetooth         | 159.90  | Eletrônicos | 40
+3          | Cafeteira Elétrica     | 289.00  | Cozinha     | 15
+4          | Mochila Executiva      | 119.90  | Acessórios  | 30
+5          | Monitor 24 Polegadas   | 849.90  | Informática | 12
+
+
+2. CLIENTES (opção 2)
+---------------------
+
+id_cliente | nome     | sobrenome | cpf            | email                       | telefone
+1          | Marina   | Costa     | 000.000.000-01 | marina.costa@example.com    | (11) 00000-0001
+2          | Lucas    | Almeida   | 000.000.000-02 | lucas.almeida@example.com   | (21) 00000-0002
+3          | Beatriz  | Ribeiro   | 000.000.000-03 | beatriz.ribeiro@example.com | (31) 00000-0003
+4          | Rafael   | Oliveira  | 000.000.000-04 | rafael.oliveira@example.com | (41) 00000-0004
+5          | Camila   | Santos    | 000.000.000-05 | camila.santos@example.com   | (51) 00000-0005
+
+
+3. ENDEREÇOS (opção 3)
+----------------------
+
+id_endereço | id_cliente | cep       | estado            | cidade         | numero_casa
+1           | 1          | 01000-001 | São Paulo         | São Paulo      | 125
+2           | 2          | 20000-002 | Rio de Janeiro    | Rio de Janeiro | 340
+3           | 3          | 30000-003 | Minas Gerais      | Belo Horizonte | 78
+4           | 4          | 80000-004 | Paraná            | Curitiba       | 215
+5           | 5          | 90000-005 | Rio Grande do Sul | Porto Alegre   | 560
+
+
+4. PEDIDOS (opção 4)
+--------------------
+
+id_pedido | id_cliente | id_produto | data_envio | status
+1         | 1          | 1          | 2026-12-01 | Entregue
+2         | 2          | 2          | 2026-12-05 | Entregue
+3         | 1          | 3          | 2026-12-12 | Enviado
+4         | 4          | 4          | 2026-12-18 | Enviado
+5         | 5          | 5          | 2026-12-28 | Pendente
+
+
+CONSULTAS PARA TESTAR (opção 5)
+------------------------------
+
+SELECT * FROM produtos;
+SELECT * FROM clientes;
+SELECT * FROM endereços;
+SELECT * FROM pedidos;
+
+Use também os demais scripts SQL da pasta para consultar os relacionamentos.

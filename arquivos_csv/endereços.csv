@@ -1,0 +1,6 @@
+id_cliente,cep,estado,cidade,numero_casa
+1,01000-001,São Paulo,São Paulo,125
+2,20000-002,Rio de Janeiro,Rio de Janeiro,340
+3,30000-003,Minas Gerais,Belo Horizonte,78
+4,80000-004,Paraná,Curitiba,215
+5,90000-005,Rio Grande do Sul,Porto Alegre,560

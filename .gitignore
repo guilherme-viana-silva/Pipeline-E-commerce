@@ -1,0 +1,17 @@
+# Arquivos de cache do Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Ambiente virtual
+venv/
+.venv/
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+!.env.example
+.aws/
+
+# Configuração local do editor
+.vscode/

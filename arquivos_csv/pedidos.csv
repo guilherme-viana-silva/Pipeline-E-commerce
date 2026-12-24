@@ -1,0 +1,6 @@
+id_cliente,id_produto,data_envio,status
+1,1,2026-12-01,Entregue
+2,2,2026-12-05,Entregue
+1,3,2026-12-12,Enviado
+4,4,2026-12-18,Enviado
+5,5,2026-12-28,Pendente

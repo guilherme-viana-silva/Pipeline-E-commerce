@@ -1,0 +1,27 @@
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: ${senha_postgres:?defina senha_postgres no arquivo .env}
+    volumes:
+      - dados_postgres:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  app:
+    build: .
+    environment:
+      senha_postgres: ${senha_postgres:?defina senha_postgres no arquivo .env}
+      nome_database: ${nome_database:?defina nome_database no arquivo .env}
+      POSTGRES_HOST: db
+    volumes:
+      - ./arquivos_csv:/app/arquivos_csv:ro
+    depends_on:
+      db:
+        condition: service_healthy
+
+volumes:
+  dados_postgres:
