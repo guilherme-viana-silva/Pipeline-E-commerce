@@ -1,4 +1,3 @@
--- Active: 1773698948922@@127.0.0.1@5432@ecommerce
 -- Exemplo de consulta SQL para obter os pedidos dos clientes
 select
 	t1.id_cliente,
